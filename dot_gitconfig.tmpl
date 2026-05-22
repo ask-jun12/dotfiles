@@ -1,0 +1,31 @@
+[user]
+	name = {{ .name }}
+	email = {{ .email }}
+[credential]
+{{- if eq .chezmoi.os "windows" }}
+	helper = manager-core
+{{- else if eq .chezmoi.os "darwin" }}
+	helper = osxkeychain
+{{- else }}
+	helper = cache --timeout=28800
+{{- end }}
+[ghq]
+	root = {{ .ghq_root | replace "\\" "\\\\" }}
+[core]
+	autocrlf = input
+	filemode = false
+	editor = "vim"
+[pager]
+	diff = "delta --color-only"
+	log = "delta --color-only"
+	reflog = "delta --color-only"
+	show = "delta --color-only"
+	branch = "delta --color-only --features=side-by-side"
+[delta]
+	plus-style = "syntax #012800"
+	minus-style = "syntax #340000"
+	syntax-theme = "Monokai Extended Bright"
+	navigate = true
+	side-by-side = true
+[interactive]
+	diffFilter = "delta --color-only"
