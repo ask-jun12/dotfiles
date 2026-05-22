@@ -3,11 +3,11 @@
 --
 -- See the kickstart.nvim README for more information
 return {
-  require 'custom.plugins.nvim-cmp',
-  require 'custom.plugins.plenary',
+  -- require 'custom.plugins.nvim-cmp',
+  -- require 'custom.plugins.plenary',
   -- require 'custom.plugins.markdown-preview',
-  require 'custom.plugins.lazygit',
-  require 'custom.plugins.toggleterm',
+  -- require 'custom.plugins.lazygit',
+  -- require 'custom.plugins.toggleterm',
   require 'custom.plugins.pastify',
   require 'custom.plugins.modes',
 }
