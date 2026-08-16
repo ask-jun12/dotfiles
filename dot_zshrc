@@ -1,5 +1,5 @@
 ## 環境変数用ファイルを読み込む
-source "$HOME/.zshenv.local"
+source "$HOME/.zsh_env"
 
 ## オリジナル関数用ファイルを読み込む
 source "$HOME/.zsh_functions"
@@ -16,8 +16,6 @@ promptinit
 # prompt adam1
 
 setopt histignorealldups sharehistory
-if [ -e /home/jun12/.nix-profile/etc/profile.d/nix.sh ]; then . /home/jun12/.nix-profile/etc/profile.d/nix.sh; fi # added by Nix installer
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
 
 ## シェル内で1000行の履歴を保持し、~/.zsh_historyに保存
 HISTSIZE=1000
@@ -49,5 +47,4 @@ zstyle ':completion:*' select-prompt %SScrolling active: current selection at %p
 zstyle ':completion:*' use-compctl false
 zstyle ':completion:*' verbose true
 zstyle ':completion:*:*:kill:*:processes' list-colors '=(#b) #([0-9]#)*=0=01;31'
-zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd
-
+zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'

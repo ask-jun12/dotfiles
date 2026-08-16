@@ -1,4 +1,3 @@
 # このファイルにエイリアスを記載してください
 alias ll='lsd -alF'
 alias gtr='git gtr'
-alias fd='fdfind'
